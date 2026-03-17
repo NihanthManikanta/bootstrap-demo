@@ -35,7 +35,7 @@ const Card: React.FC<CardProps> = ({ title, description, image }) => {
         />
       )}
       <div className="card-body d-flex flex-column p-4">
-        <h5 className="card-title mb-3 text-primary fw-bold">{title}</h5>
+        <h5 className="card-title mb-3 fw-bold">{title}</h5>
         <p className="card-text flex-grow-1 text-muted">{description}</p>
         <Button label="Learn More" variant="primary" />
       </div>
